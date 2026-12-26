@@ -10,6 +10,8 @@ Standard library only, no network.
 Editor note (2026-12-26): picture unchanged; size and dimensions
 re-verified offline before submission. The copy is byte-identical
 to the bundled entry.png, so no recompression can blur the cat.
+Third pass: the dimension check reads only the PNG header, so it
+stays fast and never decodes the whole picture.
 """
 
 import os

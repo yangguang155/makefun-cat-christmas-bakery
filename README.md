@@ -33,4 +33,5 @@ words anywhere in the image.
   three beats that survive at 160px.
 - Editor pass 2026-12-26: picture unchanged, 1024x1024 PNG
   re-verified under 1 MiB before submission. Second pass confirmed
-  the badges point at this bounty and repository.
+  the badges point at this bounty and repository. Third pass
+  re-ran the copy check; output stayed byte-identical.
