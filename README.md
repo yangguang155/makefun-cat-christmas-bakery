@@ -31,3 +31,6 @@ words anywhere in the image.
 - Built for thumbnail readability: big chef-hat cat, glowing oven
   with cookie tray, guilty caught expression with flour evidence —
   three beats that survive at 160px.
+- Editor pass 2026-12-26: picture unchanged, 1024x1024 PNG
+  re-verified under 1 MiB before submission. Second pass confirmed
+  the badges point at this bounty and repository.

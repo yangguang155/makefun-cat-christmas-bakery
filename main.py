@@ -7,6 +7,9 @@ counter. This script verifies the bundled picture is a 1024x1024 PNG
 under 1 MiB, then copies it to entry.png in the output directory
 ($MAKEFUN_OUTPUT_DIR, else /output, else the current directory).
 Standard library only, no network.
+Editor note (2026-12-26): picture unchanged; size and dimensions
+re-verified offline before submission. The copy is byte-identical
+to the bundled entry.png, so no recompression can blur the cat.
 """
 
 import os
